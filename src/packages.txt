@@ -1,0 +1,4 @@
+P1,Bamboo Bliss,Aromatherapy,4,9:00 AM,24,4000.00
+P2,Ocean Mist,Hydrotherapy,6,11:30 AM,30,5500.00
+P3,Stone Harmony,Deep Tissue,2,2:00 PM,14,6200.00
+P4,Herbal Sanctuary,Ayurvedic,8,4:30 PM,16,4800.00
